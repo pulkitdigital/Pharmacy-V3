@@ -1,0 +1,57 @@
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import 'tailwindcss';
+
+/* Brand colours and fonts: change them here for each pharmacy. */
+@theme {
+  --font-sans: Poppins, 'Noto Sans', system-ui, sans-serif;
+  --font-display: Poppins, 'Noto Sans', system-ui, sans-serif;
+  --color-brand: #2347c5;
+  --color-brand-dark: #19339a;
+  --color-tint: #edf2fd;
+  --color-tint-dark: #dbe5fb;
+  --color-line: #dde4f5;
+  --color-ink: #131b3a;
+  --color-soft: #535d7c;
+  --color-coral: #d8432b;
+  --color-peach: #ffeae4;
+  --color-ok: #0f7a55;
+  --color-low: #9a5200;
+  --breakpoint-nav: 66.25rem; /* full menu from here up, bottom bar below */
+}
+
+@layer base {
+  html {
+    color-scheme: only light;
+    scrollbar-color: #a9b8e6 #f4f7fe;
+  }
+  body {
+    @apply overflow-x-clip bg-white font-sans text-base leading-relaxed text-ink;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply leading-tight font-semibold tracking-tight text-balance;
+  }
+  b {
+    @apply font-semibold;
+  }
+  button,
+  summary {
+    @apply cursor-pointer;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-amber-500;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Navkiran Hospital Pharmacy",
+  "hospital": "Navkiran Hospital",
+  "url": "https://www.example.com",
+  "form20": "UP00200000000",
+  "form21": "UP00210000000",
+  "valid": "31 March 2029",
+  "holder": "Navkiran Healthcare LLP",
+  "street": "Ground Floor, Navkiran Hospital, Station Road",
+  "city": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "pin": "211001",
+  "phone": "0532 555 0142",
+  "whatsapp": "910000000000",
+  "email": "pharmacy@example.com",
+  "hours": "24 hours, all days",
+  "where": "Ground floor, beside the OPD billing desk",
+  "payment": "Cash, UPI, cards, or added to the hospital bill",
+  "sampleNote": "Sample details for demonstration. Replace with the pharmacy's own.",
+  "pharmacists": [
+    {"name": "Asha Verma", "reg": "UPPC 000001", "role": "Chief pharmacist", "shift": "8 am to 4 pm", "photo": ""},
+    {"name": "Imran Khan", "reg": "UPPC 000002", "role": "Registered pharmacist", "shift": "4 pm to 12 am", "photo": ""},
+    {"name": "Ravi Yadav", "reg": "UPPC 000003", "role": "Registered pharmacist", "shift": "12 am to 8 am", "photo": ""}
+  ],
+  "services": [
+    {"title": "Ward supply for admitted patients", "short": "Medicines go to the ward against the doctor's indent and appear on the patient's bill.", "points": ["Nursing staff send an indent signed by the treating doctor", "The pharmacist checks dose and duplication before issue", "Unused sealed items go back to the pharmacy before discharge and are adjusted on the bill"]},
+    {"title": "OPD counter", "short": "Bring the prescription from your consultation. Outside prescriptions are served too.", "points": ["Prescriptions from our doctors and from outside are both accepted", "You can ask for a lower-priced brand of the same salt; the pharmacist will check with your doctor where needed", "Every sale comes with a printed bill showing batch and expiry"]},
+    {"title": "Emergency medicines", "short": "The counter stays open through the night for casualty and ICU needs.", "points": ["Emergency and ICU indents are served first", "If an item is out of stock, staff tell you straight away and suggest where to look"]},
+    {"title": "Cold storage", "short": "Insulin, vaccines and other temperature-sensitive items stay refrigerated until handed over.", "points": ["Refrigerated items are handed over last, just before you leave", "Ask for a cold pack if your journey is long", "Cold-storage items cannot be returned"]},
+    {"title": "Discharge medicines", "short": "A pharmacist explains each medicine, when to take it and for how long.", "points": ["Medicines are matched against the discharge summary", "You get timing instructions in Hindi or English", "Keep the pharmacy number for questions after you reach home"]},
+    {"title": "Surgical items and devices", "short": "Dressings, syringes, catheters and monitors, with prices listed online.", "points": ["Devices and consumables are in the same stock list as medicines", "Staff show you how to use home devices such as oximeters"]}
+  ],
+  "about": [
+    "Navkiran Hospital Pharmacy is the in-house pharmacy of Navkiran Hospital. It supplies the wards, operation theatre, ICU and OPD from one licensed premises on the ground floor.",
+    "A registered pharmacist is present on every shift. Their names, registration numbers and hours are on this website, along with the drug licence and the prices of what we stock."
+  ],
+  "practices": [
+    {"title": "Buying", "text": "Stock is bought from licensed distributors against a proper invoice. Batch numbers are recorded when goods arrive."},
+    {"title": "Storing", "text": "Medicines are kept as their labels direct. Items close to expiry are separated and removed from sale."},
+    {"title": "Dispensing", "text": "Prescription medicines are handed over only by a registered pharmacist, against a valid prescription."},
+    {"title": "Pricing", "text": "No item is billed above its printed MRP. The purchase price and patient price are both in the stock list."}
+  ],
+  "returns": [
+    "Bring the original bill within 7 days of purchase.",
+    "Packs must be sealed, undamaged and not close to expiry.",
+    "Cold-storage items, injections, opened strips and used devices cannot be returned.",
+    "Admitted patients should return unused items through the ward before the final bill is made.",
+    "A wrong, damaged or expired item is replaced or refunded at any time. Please tell us at once."
+  ]
+}
